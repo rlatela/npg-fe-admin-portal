@@ -1,0 +1,30 @@
+{
+  "name": "npg-fe-admin-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "mock:login": "node mocks/functions/login.js",
+    "mock:create-merchant": "node mocks/functions/createMerchant.js",
+    "mock:generate-merchants": "node mocks/functions/generateMerchants.js",
+    "mock:list-merchants": "node mocks/functions/listMerchants.js",
+    "mock:list-merchants-paginated": "node mocks/functions/listMerchantsPaginated.js",
+    "mock:update-merchant": "node mocks/functions/updateMerchant.js",
+    "mock:create-terminal": "node mocks/functions/createTerminal.js",
+    "mock:list-terminals": "node mocks/functions/listTerminalsByMerchant.js",
+    "mock:update-terminal": "node mocks/functions/updateTerminal.js",
+    "mock:delete-terminal": "node mocks/functions/deleteTerminal.js",
+    "mock:run-all": "node mocks/runAll.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^8.0.16",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {}
+}
